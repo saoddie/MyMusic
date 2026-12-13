@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "tracks": {
+        "610000000000001": {
+          "title": "Тебя любить",
+          "artists": [
+            {
+              "id": 8095900,
+              "name": "Три дня дождя"
+            }
+          ]
+        }
+      },
+      "albums": {
+        "2100000001": {
+          "title": "Тебя любить",
+          "artists": [
+            {
+              "id": 8095900,
+              "name": "Три дня дождя"
+            }
+          ],
+          "releaseDate": "2020-08-26T00:00:00+03:00",
+          "volumes": [
+            [
+              {
+                "id": "610000000000001"
+              }
+            ]
+          ],
+          "coverUri": "raw.githubusercontent.com/saoddie/MyMusic/refs/heads/main/covers/2100000001-1797183491214.jpg"
+        }
+      },
+      "tracksStorages": [
+        {
+          "urlTemplate": "https://raw.githubusercontent.com/saoddie/MyMusic/refs/heads/main/tracks/%%",
+          "tracks": {
+            "610000000000001": {
+              "url": "610000000000001.m4a",
+              "durationMs": 166813,
+              "v": 1797183491214
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
