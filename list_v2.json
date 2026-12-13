@@ -10,6 +10,24 @@
               "name": "Три дня дождя"
             }
           ]
+        },
+        "610000000000002": {
+          "title": "Эклер",
+          "artists": [
+            {
+              "id": 7883696,
+              "name": "Heronwater"
+            }
+          ]
+        },
+        "610000000000003": {
+          "title": "Нагреваю",
+          "artists": [
+            {
+              "id": 7883696,
+              "name": "Heronwater"
+            }
+          ]
         }
       },
       "albums": {
@@ -30,6 +48,27 @@
             ]
           ],
           "coverUri": "raw.githubusercontent.com/saoddie/MyMusic/refs/heads/main/covers/2100000001-1797183491214.jpg"
+        },
+        "2100000002": {
+          "title": "4 DAYS AFTER HB",
+          "artists": [
+            {
+              "id": 7883696,
+              "name": "Heronwater"
+            }
+          ],
+          "releaseDate": "2022-10-21T00:00:00+03:00",
+          "volumes": [
+            [
+              {
+                "id": "610000000000002"
+              },
+              {
+                "id": "610000000000003"
+              }
+            ]
+          ],
+          "coverUri": "raw.githubusercontent.com/saoddie/MyMusic/refs/heads/main/covers/2100000002-1797184556734.jpg"
         }
       },
       "tracksStorages": [
@@ -40,6 +79,16 @@
               "url": "610000000000001.m4a",
               "durationMs": 166813,
               "v": 1797183491214
+            },
+            "610000000000002": {
+              "url": "610000000000002.m4a",
+              "durationMs": 111526,
+              "v": 1797184556734
+            },
+            "610000000000003": {
+              "url": "610000000000003.m4a",
+              "durationMs": 214948,
+              "v": 1797184556734
             }
           }
         }
