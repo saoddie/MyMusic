@@ -92,7 +92,8 @@
             }
           }
         }
-      ]
+      ],
+      "showInStudioAlbums": false
     }
   ]
 }
