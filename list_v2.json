@@ -75,6 +75,16 @@
         {
           "urlTemplate": "https://raw.githubusercontent.com/saoddie/MyMusic/refs/heads/main/tracks/%%",
           "tracks": {
+            "150853438": {
+              "url": "150853438.m4a",
+              "durationMs": 103468,
+              "v": 1797502116693
+            },
+            "150853443": {
+              "url": "150853443.mp3",
+              "durationMs": 96804,
+              "v": 1797501904727
+            },
             "155586897": {
               "url": "155586897.mp3",
               "durationMs": 87795,
@@ -94,11 +104,32 @@
               "url": "610000000000003.m4a",
               "durationMs": 214948,
               "v": 1797184556734
+            },
+            "610000000000004": {
+              "url": "610000000000004.m4a",
+              "durationMs": 88050,
+              "v": 1797502316668
             }
           }
         }
       ],
-      "showInStudioAlbums": false
+      "showInStudioAlbums": false,
+      "albumAdditions": {
+        "42534208": [
+          {
+            "id": "610000000000004",
+            "title": "RAP freestyle 100% **RAW & RARE** $2033",
+            "artists": [
+              {
+                "id": 21408727,
+                "name": "Anonymous Ember"
+              }
+            ],
+            "disc": 1,
+            "position": 6
+          }
+        ]
+      }
     }
   ]
 }
